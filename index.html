@@ -3,12 +3,118 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi página</title>
+    <meta name="theme-color" content="#12382f">
+    <meta name="description" content="Un recorrido navideño por los elfos, duendes y seres mágicos de las fiestas alrededor del mundo.">
+    <title>Pequeños seres, grandes fiestas | Atlas de Navidad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="assets/js/main.js" defer></script>
 </head>
 <body>
-    <h1>Hola, mundo</h1>
-    <p>Esta es una página HTML básica.</p>
-    <a target="_blank" href="https://www.ufv.es">Visita nuestro sitio web</a>
-<a href="pagina2.html">Ir a la página 2</a> 
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Atlas de Navidad, inicio">
+            <span class="brand-mark" aria-hidden="true">✳</span>
+            <span>ATLAS <span class="brand-light">DE NAVIDAD</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span class="menu-icon" aria-hidden="true"></span>
+            <span class="sr-only">Abrir menú</span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+            <a class="active" aria-current="page" href="index.html">Inicio</a>
+            <a href="pages/norteamerica.html">Norteamérica</a>
+            <a href="pages/islandia.html">Islandia</a>
+            <a href="pages/escandinavia.html">Escandinavia</a>
+            <a href="pages/europa-central.html">Europa central</a>
+            <a href="pages/reino-unido.html">Reino Unido</a>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <section class="hero">
+            <img class="hero-image" src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="Luces cálidas y adornos de Navidad en un árbol" fetchpriority="high">
+            <div class="hero-shade"></div>
+            <div class="hero-content">
+                <p class="eyebrow"><span class="eyebrow-line"></span> UN ATLAS DE PEQUEÑAS MARAVILLAS</p>
+                <h1>La Navidad<br>también es cosa<br>de <em>elfos.</em></h1>
+                <p class="hero-description">De los talleres del Polo Norte a las montañas de Islandia: descubre los seres diminutos que llenan de historias el invierno.</p>
+                <a class="button button-light" href="#explorar">Explorar las tradiciones <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-caption">Cuentos, costumbres y magia compartida</div>
+        </section>
+
+        <section class="intro section-wrap" id="explorar">
+            <div class="intro-mark" aria-hidden="true">✳</div>
+            <div>
+                <p class="eyebrow eyebrow-dark">UN DETALLE IMPORTANTE</p>
+                <h2>No todos los seres mágicos<br>son elfos… y ahí está la magia.</h2>
+            </div>
+            <p class="intro-copy">La imagen del elfo que ayuda a Papá Noel es popular en muchos lugares, pero cada país tiene sus propios personajes. Algunos son espíritus del hogar, otros trotamundos traviesos. Aquí te contamos qué los hace únicos.</p>
+        </section>
+
+        <section class="destinations section-wrap" aria-labelledby="destinations-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow eyebrow-dark">CINCO PARADAS, CINCO MUNDOS</p>
+                    <h2 id="destinations-title">El mapa de la magia</h2>
+                </div>
+                <span class="section-index">01 — 05</span>
+            </div>
+            <div class="card-grid">
+                <a class="destination-card card-wide" href="pages/norteamerica.html">
+                    <img src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Decoración navideña acogedora en una casa" loading="lazy">
+                    <span class="card-overlay"></span>
+                    <span class="card-number">01 / AMÉRICA DEL NORTE</span>
+                    <span class="card-title">El taller de<br>Papá Noel</span>
+                    <span class="card-link">Conocer la historia <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="destination-card" href="pages/islandia.html">
+                    <img src="https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Paisaje invernal de Islandia" loading="lazy">
+                    <span class="card-overlay"></span>
+                    <span class="card-number">02 / ISLANDIA</span>
+                    <span class="card-title">Trece visitantes<br>de invierno</span>
+                    <span class="card-link">Conocer la historia <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="destination-card" href="pages/escandinavia.html">
+                    <img src="https://images.unsplash.com/photo-1513297887119-d46091b24bfa?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Adornos tradicionales para celebrar la Navidad" loading="lazy">
+                    <span class="card-overlay"></span>
+                    <span class="card-number">03 / ESCANDINAVIA</span>
+                    <span class="card-title">El guardián<br>del hogar</span>
+                    <span class="card-link">Conocer la historia <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="destination-card" href="pages/europa-central.html">
+                    <img src="https://images.unsplash.com/photo-1512389098783-66b81f86e199?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Mercado navideño iluminado durante el invierno" loading="lazy">
+                    <span class="card-overlay"></span>
+                    <span class="card-number">04 / EUROPA CENTRAL</span>
+                    <span class="card-title">Compañeros<br>de San Nicolás</span>
+                    <span class="card-link">Conocer la historia <span aria-hidden="true">↗</span></span>
+                </a>
+                <a class="destination-card" href="pages/reino-unido.html">
+                    <img src="https://images.unsplash.com/photo-1482517967863-00e15c9b44be?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Árbol navideño decorado con luces cálidas" loading="lazy">
+                    <span class="card-overlay"></span>
+                    <span class="card-number">05 / REINO UNIDO</span>
+                    <span class="card-title">Un elfo en<br>casa, hoy</span>
+                    <span class="card-link">Conocer la historia <span aria-hidden="true">↗</span></span>
+                </a>
+            </div>
+        </section>
+
+        <section class="quote-band">
+            <div class="quote-inner">
+                <span class="quote-star" aria-hidden="true">✳</span>
+                <blockquote>“Las tradiciones viajan, cambian de nombre y se transforman. Lo que permanece es el gusto por contar historias en familia.”</blockquote>
+                <p>EL ESPÍRITU DE LAS FIESTAS</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span><span>ATLAS <span class="brand-light">DE NAVIDAD</span></span></a>
+        <p>Un viaje por las criaturas y costumbres del invierno.</p>
+        <a class="back-top" href="#">Volver arriba ↑</a>
+    </footer>
 </body>
 </html>
